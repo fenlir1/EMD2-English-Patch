@@ -1,0 +1,123 @@
+name: Crash, freeze or bug
+description: The game crashes, freezes, shows garbage text, or something behaves wrong since installing the patch.
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry you hit this! The details below help us reproduce it.
+        **Tip:** if you can, keep a save or save state from just before it happens. We may ask for it.
+        If the same thing happens in the unpatched Japanese game, please say so.
+
+  - type: dropdown
+    id: version
+    attributes:
+      label: Patch version
+      options:
+        - v1.0 beta
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options:
+        - The game crashed or closed
+        - The game froze or soft-locked
+        - Garbled text, missing letters or odd symbols
+        - Graphics or image glitch
+        - Something else behaves wrong
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Where were you?
+      description: Chapter, quest, dungeon and floor, or menu.
+      placeholder: "e.g. 4th Branch 7F, using a skill on a sleeping monster"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing just before it happened?
+      description: Step by step, as best you remember.
+      placeholder: |
+        1. Opened the Skills menu with the Blademaster
+        2. Picked ...
+        3. The game froze
+    validations:
+      required: true
+
+  - type: dropdown
+    id: repeat
+    attributes:
+      label: Does it happen again if you repeat the steps?
+      options:
+        - "Yes, every time"
+        - Sometimes
+        - "No, only once"
+        - Haven't tried
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Playing on
+      options:
+        - Real 3DS / 2DS, Luma folder on the SD card
+        - Real 3DS / 2DS, patched CIA installed
+        - Azahar
+        - Citra or another emulator
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: platform_version
+    attributes:
+      label: Emulator or system version
+      placeholder: "e.g. Azahar 2125.0 / 3DS 11.17 + Luma 13.1"
+
+  - type: dropdown
+    id: game_update
+    attributes:
+      label: Is the Japanese 1.1 game update installed?
+      description: The patch is built for the 1.1 update.
+      options:
+        - "Yes"
+        - "No"
+        - I use the patched CIA (the update is built in)
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: other_mods
+    attributes:
+      label: Any other mods or cheats active?
+      options:
+        - "No"
+        - "Yes (please list them below)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, video, log or anything else
+      description: Drag and drop images, a short clip, or a zipped log here. Emulator users can include the log file.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the open reports and this one isn't there yet.
+          required: true

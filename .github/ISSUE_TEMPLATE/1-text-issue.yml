@@ -1,0 +1,105 @@
+name: Text problem
+description: A typo, an awkward or wrong line, text that runs out of its box, or a name that doesn't match.
+title: "[Text] "
+labels: ["text", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for playing the English patch and for taking the time to report this!
+        One problem per report, please. It makes each one quick to find and fix.
+
+  - type: dropdown
+    id: version
+    attributes:
+      label: Patch version
+      description: Shown in the patch's readme and on the download page.
+      options:
+        - v1.0 beta
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - Typo, grammar or spelling
+        - Awkward or unclear line
+        - Mistranslation (the meaning seems wrong)
+        - Text runs past or is cut off in its box
+        - Wrong or inconsistent name or term
+        - Japanese text left untranslated
+        - Other text problem
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the game?
+      options:
+        - Main story scene
+        - Quest
+        - Town (a shop, the guild, a facility, townsfolk)
+        - In a dungeon (battle log, items, traps, messages)
+        - Menu, item, skill or monster description
+        - Tutorial
+        - Title screen, banner or other image
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Exactly where?
+      description: Chapter, quest name, dungeon and floor, menu path, or who was speaking.
+      placeholder: "e.g. Chapter 3, after beating the boss, Traore talking to Yobo / 2nd Branch 4F / Items > Medica"
+    validations:
+      required: true
+
+  - type: textarea
+    id: text
+    attributes:
+      label: The text as it appears
+      description: Copy the line exactly, including any odd spacing. If it runs over several boxes, include the boxes around it.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What should it say? (optional)
+      description: Your suggested wording, or why it seems wrong. If you read Japanese and know the original line, add it here too.
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag and drop or paste an image here. Please include both screens if you can. A screenshot is the fastest way for us to find the line.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Playing on
+      options:
+        - Real 3DS / 2DS, Luma folder on the SD card
+        - Real 3DS / 2DS, patched CIA installed
+        - Azahar
+        - Citra or another emulator
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the open reports and this one isn't there yet.
+          required: true

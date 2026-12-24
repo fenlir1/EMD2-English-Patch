@@ -1,0 +1,21 @@
+name: Something else
+description: Feedback or a problem that doesn't fit the other two forms.
+title: "[Other] "
+labels: ["needs-triage"]
+body:
+  - type: dropdown
+    id: version
+    attributes:
+      label: Patch version
+      options:
+        - v1.0 beta
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell us about it
+      description: Screenshots welcome. Drag and drop them here.
+    validations:
+      required: true
