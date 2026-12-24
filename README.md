@@ -1,6 +1,6 @@
 # Etrian Mystery Dungeon 2: English fan translation
 
-**Version v1.0 beta** · [Download](../../releases) · [Report a problem](../../issues/new/choose) · [Known issues](KNOWN_ISSUES.md)
+**Version v1.0.1 beta** · [Download](../../releases) · [Report a problem](../../issues/new/choose) · [Known issues](KNOWN_ISSUES.md)
 
 An unofficial English translation of *Sekaiju to Fushigi no Dungeon 2* for the Nintendo 3DS, the 2017 sequel to Etrian Mystery Dungeon that never left Japan.
 
@@ -60,7 +60,7 @@ We compared the speed on a New 3DS with the CIA of an earlier test version. This
 - Check [Known issues](KNOWN_ISSUES.md) and the [open reports](../../issues) first.
 - One problem per report, with a screenshot if you can.
 
-Fixes go out in numbered updates with a changelog.
+Fixes go out in numbered updates, listed in the [changelog](CHANGELOG.md).
 
 ## How it was made
 

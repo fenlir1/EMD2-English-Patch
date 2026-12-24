@@ -15,6 +15,7 @@ body:
     attributes:
       label: Patch version
       options:
+        - v1.0.1 beta
         - v1.0 beta
         - Not sure
     validations:
@@ -48,7 +49,7 @@ body:
       label: What were you doing just before it happened?
       description: Step by step, as best you remember.
       placeholder: |
-        1. Opened the Skills menu with the Blademaster
+        1. Opened the Skills menu with the Kenkaku
         2. Picked ...
         3. The game froze
     validations:
