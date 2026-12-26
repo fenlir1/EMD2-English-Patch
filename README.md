@@ -1,6 +1,6 @@
 # Etrian Mystery Dungeon 2: English fan translation
 
-**Version v1.0.1 beta** · [Download](../../releases) · [Report a problem](../../issues/new/choose) · [Known issues](KNOWN_ISSUES.md)
+**Version v1.0.2 beta** · [Download](../../releases) · [Report a problem](../../issues/new/choose) · [Known issues](KNOWN_ISSUES.md)
 
 An unofficial English translation of *Sekaiju to Fushigi no Dungeon 2* for the Nintendo 3DS, the 2017 sequel to Etrian Mystery Dungeon that never left Japan.
 
@@ -47,11 +47,11 @@ An unofficial English translation of *Sekaiju to Fushigi no Dungeon 2* for the N
 
 ## Which version should I choose?
 
-- **Patched CIA:** the best performance, because its files are built into the game. Back up your save first: installing the CIA will probably erase it.
-- **Luma3DS folder:** the simplest to install, and your save stays in place. It could be slower in menus and loading, because the English files are read from the SD card.
+- **Patched CIA:** it also shows the title and banner on the HOME Menu in English. Back up your save first: installing the CIA will probably erase it.
+- **Luma3DS folder:** the simplest to install, and your save stays in place. It loads faster than in v1.0.1. We haven't compared its speed with the CIA since that change.
 - **Azahar folder:** for the emulator.
 
-We compared the speed on a New 3DS with the CIA of an earlier test version. This version's CIA hasn't been installed on a real console yet.
+This version's CIA hasn't been installed on a real console yet.
 
 ## Found a problem?
 

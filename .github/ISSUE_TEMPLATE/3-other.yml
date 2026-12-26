@@ -8,6 +8,7 @@ body:
     attributes:
       label: Patch version
       options:
+        - v1.0.2 beta
         - v1.0.1 beta
         - v1.0 beta
         - Not sure
