@@ -15,6 +15,7 @@ body:
       label: Patch version
       description: Shown in the patch's readme and on the download page.
       options:
+        - v1.0.3
         - v1.0.2 beta
         - v1.0.1 beta
         - v1.0 beta

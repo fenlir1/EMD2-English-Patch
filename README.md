@@ -1,17 +1,17 @@
 # Etrian Mystery Dungeon 2: English fan translation
 
-**Version v1.0.2 beta** · [Download](../../releases) · [Report a problem](../../issues/new/choose) · [Known issues](KNOWN_ISSUES.md)
+**Version v1.0.3** · [Download](../../releases) · [Report a problem](../../issues/new/choose) · [Known issues](KNOWN_ISSUES.md)
 
 An unofficial English translation of *Sekaiju to Fushigi no Dungeon 2* for the Nintendo 3DS, the 2017 sequel to Etrian Mystery Dungeon that never left Japan.
 
-**This is a beta.** The whole game is in English and can be played, but most of the testing was done in emulators, with some on a real New 3DS. It hasn't been tried on an older 3DS or 2DS yet, so you may still find mistakes or bugs. Reports are very welcome.
+This is the full release: the whole game is in English and can be played. Most of the testing was done in emulators, with some on a real New 3DS, and this version has been started on a real 3DS too. It hasn't been tried on an older 3DS or 2DS yet. You may still find mistakes or bugs, and reports are very welcome.
 
 ## Highlights
 
 - The story and all the main game text in English
 - Official names from the first game and Etrian Odyssey, where they exist
 - Redrawn pictures and an English keyboard for names
-- Seven bugs of the original game fixed
+- Nine bugs of the original game fixed
 - Faster processor mode on New 3DS
 - An English manual (PDF)
 - Easy to install from your own copy with the patcher, and easy to remove
@@ -36,6 +36,8 @@ An unofficial English translation of *Sekaiju to Fushigi no Dungeon 2* for the N
 - A character on double speed could take a second step into a tile that was no longer free
 - Casting Ninpo: Hide again while it was active left its bonuses on
 - With Command Interrupt on, an ally who asked before healing or using an item lost their turn if you said no
+- Skull Zones and Treasure Zones had almost none of the amber the game's data gives them
+- The Landsknecht skills Raging Edge, Spiral Slice, Hurricane and Sword Tempest never got the bonus for raised STR that their descriptions promise
 
 ## What you need
 
@@ -51,7 +53,7 @@ An unofficial English translation of *Sekaiju to Fushigi no Dungeon 2* for the N
 - **Luma3DS folder:** the simplest to install, and your save stays in place. It loads faster than in v1.0.1. We haven't compared its speed with the CIA since that change.
 - **Azahar folder:** for the emulator.
 
-This version's CIA hasn't been installed on a real console yet.
+Earlier CIAs of this patch have run on a real 3DS, but we haven't confirmed that for this version's CIA yet.
 
 ## Found a problem?
 
@@ -64,7 +66,7 @@ Fixes go out in numbered updates, listed in the [changelog](CHANGELOG.md).
 
 ## How it was made
 
-Most of the English was written by an AI (Claude), working from the Japanese script and from the official English of the first game. The project lead directed the work, helped proofread the script and decided the names and style. The code changes, including fixes for seven bugs of the original game, were made the same way and tested in emulators.
+Most of the English was written by an AI (Claude), working from the Japanese script and from the official English of the first game. The project lead directed the work, helped proofread the script and decided the names and style. The code changes, including fixes for nine bugs of the original game, were made the same way and tested in emulators.
 
 ## Credits
 
